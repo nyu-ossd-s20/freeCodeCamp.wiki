@@ -13,6 +13,6 @@ for each contribution briefly describe what it was and what you did, indicate wh
 **Contributions**
 | Contribution | Type | Description |
 |---|:---|:---|
-| Hash Table challenge test case | Pull Request | Found issue from issue list and fixed challenge that was passing when it shouldn't have (Anthony) |
-| Improving the BFS and DFS challenges | Pull Request | Found issue from issue list and added better instructions and descriptions to two challenges (Anastasia and Kyla) |
-| Add wordFrequency challenge from RosettaCode | Pull Request | Added a new challenge to add to freeCodeCamp's interview prep section (Anthony) |
+| Hash Table challenge test case | [Pull Request](https://github.com/freeCodeCamp/freeCodeCamp/pull/38441) | Found issue from issue list and fixed challenge that was passing when it shouldn't have (Anthony) |
+| Improving the BFS and DFS challenges | [Pull Request](https://github.com/freeCodeCamp/freeCodeCamp/pull/38500) | Found issue from issue list and added better instructions and descriptions to two challenges (Anastasia and Kyla) |
+| Add wordFrequency challenge from RosettaCode | [Pull Request](https://github.com/freeCodeCamp/freeCodeCamp/pull/38571) | Added a new challenge to add to freeCodeCamp's interview prep section (Anthony) |
